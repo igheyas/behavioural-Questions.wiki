@@ -125,3 +125,7 @@ They might ask:
 “How do you handle sensitive data?”
 
 We can prepare those next.
+
+
+<img width="1350" height="496" alt="image" src="https://github.com/user-attachments/assets/20b495ef-b277-4889-bc8f-a10ebbd06d1e" />
+
