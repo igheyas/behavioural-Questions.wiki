@@ -335,4 +335,8 @@ Or simulate a panel pushing you deeper (“What if analysts change their interpr
 
 Or connect this to Bayesian modelling preparation.
 
+# Glossary
+
+[Version control system]()
+
 
